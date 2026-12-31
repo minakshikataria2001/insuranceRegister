@@ -1,0 +1,1 @@
+import{o as e,t}from"./jsx-runtime-w1gPPJDd.js";var n=t();function r(){return n.jsx(n.Fragment,{children:`hello insurance register`})}function i({}){return[{title:`New React Router App`},{name:`description`,content:`Welcome to React Router!`}]}var a=e(function(){return n.jsx(r,{})});export{a as default,i as meta};
