@@ -4,7 +4,7 @@ import logoLight from "./logo-light.svg";
 export function Welcome() {
   return (
     <>
-    hello insurance register again
+    
     </>
   );
 }
